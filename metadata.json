@@ -1,0 +1,6 @@
+{
+  "name": "CheapesT",
+  "description": "The bottom-dollar e-commerce search engine that surfaces the absolute lowest purchase price for any physical item.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
